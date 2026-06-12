@@ -1,0 +1,1 @@
+The student is submitting their solution for evaluation. Read all files in workspace/, evaluate against task.md requirements and instructor/solution.md, then provide structured Pass/Fail feedback as defined in the CLAUDE.md submit mode rules.
